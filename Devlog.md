@@ -48,7 +48,7 @@ The problem is that we still know very little about this technology to face the 
 
 Well, more or less... I'd have to implement something similar to that with language models. And so we have the following diagram with the initial operation of 🌐💬 Aphra, which I detail below.
 
-![Image 5](https://www.linkedin.com/pulse/aphra-devlog-2-dise%C3%B1o-del-flujo-david-romero-santos-ttfpf)
+![Aphra Diagram](https://github.com/DavidLMS/aphra/blob/main/aphra-diagram.png?raw=true)
 
 Proposed flow for 🌐💬 Aphra
 
