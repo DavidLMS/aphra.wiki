@@ -8,6 +8,6 @@ For a thorough look at 🌐💬 Aphra's functions, parameters, and how everythin
 
 ## Devlog
 
-If you're interested in following the development journey of 🌐💬 Aphra, be sure to check out the [Devlog](#). This page will contain all the entries from the development log, offering insights into the challenges, solutions, and thought processes behind the project.
+If you're interested in following the development journey of 🌐💬 Aphra, be sure to check out the [Devlog](Devlog). This page will contain all the entries from the development log, offering insights into the challenges, solutions, and thought processes behind the project.
 
 Thanks for your interest in 🌐💬 Aphra! Feel free to explore, contribute, and use this project to inspire your own creations.
