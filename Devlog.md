@@ -153,6 +153,8 @@ Source: https://www.linkedin.com/pulse/aphra-devlog-5-escogiendo-llms-david-rome
 
 # 🌐💬 Aphra devlog #6 - How is it structured?
 
+Published Aug 16, 2024
+
 I've tried to design 🌐💬 Aphra so that testing it, incorporating it into your own project, or modifying it is as simple as possible.
 
 The first contact is as easy as accessing a Space on [Hugging Face](https://huggingface.co/). There you'll find a [Gradio](https://www.gradio.app/) interface. You only need to enter an API Key from [OpenRouter](https://openrouter.ai/), choose the models you're going to use, the source language and the target language. From there, you just need to upload a file or copy and paste a text to test the translation with 🌐💬 Aphra with a simple click.
@@ -189,6 +191,8 @@ And not much else. If all goes well, 🌐💬 Aphra will be published tomorrow, 
 Source: https://www.linkedin.com/pulse/aphra-devlog-6-c%25C3%25B3mo-se-estructura-david-romero-santos-uaarf
 
 # 🌐💬 Aphra devlog #7 - In production!
+
+Published Aug 17, 2024
 
 🌐💬 Aphra is now published.
 
