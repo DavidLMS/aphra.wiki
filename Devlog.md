@@ -1,6 +1,6 @@
 Translated from Spanish by [🌐💬 Aphra](https://github.com/DavidLMS/aphra).
 
-# Devlog of a small side project[1] - #0
+# Devlog of a small side project[^1] - #0
 
 Published Aug 5, 2024
 
