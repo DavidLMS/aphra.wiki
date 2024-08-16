@@ -14,7 +14,7 @@ Until a few years ago, achieving something like this would've been extremely dif
 
 I think the time has come. It'll be something small that I can complete in some free moments. And I want to share the technical decisions here in case anyone's interested.
 
-By the way, it already has a name: 🌐💬 Aphra.
+By the way, it already has a name: **🌐💬 Aphra**.
 
 Source: https://www.linkedin.com/pulse/devlog-de-un-peque%25C3%25B1o-side-project-0-david-romero-santos-mykqe
 
