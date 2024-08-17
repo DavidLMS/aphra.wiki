@@ -204,4 +204,4 @@ You can access all the information and code of 🌐💬 Aphra in the [official r
 
 I hope you like it and, of course, that you're encouraged to contribute ☺️.
 
-Source: 
+Source: https://www.linkedin.com/pulse/aphra-devlog-7-en-producci%25C3%25B3n-david-romero-santos-nwp9f
