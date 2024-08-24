@@ -8,7 +8,7 @@ To begin, you'll need to include the necessary components of Aphra in your proje
    
 2. **Modify the prompts**: Customize the prompts in the `prompts` folder to better suit your content. Most importantly, adapt the `step5_user.txt` prompt to guide the translation process according to your specific needs. You can see an example of how this was done for a blog in [this file](https://github.com/DavidLMS/davidlms.com/blob/master/aphra/prompts/step5_user.txt).
 
-3. **Include aphra_runner.py**: Copy the `aphra_runner.py` script to the root of your project. This script allows you to execute Aphra from the command line, which is essential for running it within a GitHub Action.
+3. **Include aphra_runner.py**: Copy the `aphra_runner.py` script to the root of your project. This script allows you to execute Aphra from the command line, which facilitates running it within a GitHub Action.
 
 4. **Add your API key as a secret**: In the case of GitHub Actions, it's important to store your API key securely by adding it as a secret in your repository settings. In this example, the secret is named `API_KEY_OPENROUTER`. This ensures that your API key is not exposed in plaintext within your repository.
 
