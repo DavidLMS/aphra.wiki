@@ -8,7 +8,7 @@ For a thorough look at 🌐💬 Aphra's functions, parameters, and how everythin
 
 ## Using in a pipeline
 
-If you want to learn how to integrate 🌐💬 Aphra into your CI/CD pipeline, including how to automate translation using GitHub Actions, check out the [Using 🌐💬 Aphra in a Pipeline](Using-in-a-pipeline) page. This guide will walk you through the setup process and provide an example configuration.
+If you want to learn how to integrate 🌐💬 Aphra into your CI/CD pipeline, including how to automate translation using GitHub Actions, check out the [Using in a pipeline](Using-in-a-pipeline) page. This guide will walk you through the setup process and provide an example configuration.
 
 ## Devlog
 
