@@ -1,4 +1,4 @@
-Incorporating 🌐💬 Aphra into your GitHub Actions pipeline allows you to automate the translation of content whenever a push is made to your repository. This guide will walk you through the necessary steps to set up such a pipeline, using a blog translation as an example. You can adapt this process to any type of content you want to translate.
+Incorporating 🌐💬 Aphra into your pipeline allows you to automate the translation of content whenever specific triggers occur, such as a push to a repository. While this page specifically demonstrates how to set up such a pipeline using GitHub Actions, the same principles can be applied to other CI/CD tools or workflows.
 
 ## Step 1: Set Up Aphra in Your Project
 
