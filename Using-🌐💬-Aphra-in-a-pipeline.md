@@ -10,6 +10,8 @@ To begin, you'll need to include the necessary components of Aphra in your proje
 
 3. **Include aphra_runner.py**: Copy the `aphra_runner.py` script to the root of your project. This script allows you to execute Aphra from the command line, which is essential for running it within a GitHub Action.
 
+4. **Add your API key as a secret**: In the case of GitHub Actions, it's important to store your API key securely by adding it as a secret in your repository settings. In this example, the secret is named `API_KEY_OPENROUTER`. This ensures that your API key is not exposed in plaintext within your repository.
+
 ## Step 2: Set Up the GitHub Action
 
 Next, you'll set up a GitHub Action to automate the translation process whenever content is pushed to your repository.
