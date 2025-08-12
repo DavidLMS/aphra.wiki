@@ -208,6 +208,8 @@ Source: https://www.linkedin.com/pulse/aphra-devlog-7-en-producci%25C3%25B3n-dav
 
 # 🌐💬 Aphra devlog #8 - Ready to grow
 
+Published Jul 7, 2025
+
 It's been roughly a year since I published 🌐💬 Aphra. It was born to address a need: automatically handling English translations of articles on my blog [davidlms.com](https://davidlms.com).
 
 I'm very satisfied with the result, but I believe it has much greater potential. Its architecture, until now, fulfilled its purpose. However, it has turned out to be a significant bottleneck in its capacity to grow.
