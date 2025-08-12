@@ -205,3 +205,22 @@ You can access all the information and code of 🌐💬 Aphra in the [official r
 I hope you like it and, of course, that you're encouraged to contribute ☺️.
 
 Source: https://www.linkedin.com/pulse/aphra-devlog-7-en-producci%25C3%25B3n-david-romero-santos-nwp9f
+
+# 🌐💬 Aphra devlog #8 - Ready to grow
+
+It's been roughly a year since I published 🌐💬 Aphra. It was born to address a need: automatically handling English translations of articles on my blog [davidlms.com](https://davidlms.com).
+
+I'm very satisfied with the result, but I believe it has much greater potential. Its architecture, until now, fulfilled its purpose. However, it has turned out to be a significant bottleneck in its capacity to grow.
+
+Today I want to announce that the new 🌐💬 Aphra 2.0 is ready. Its main novelty? It has evolved into a modular system. This means that, from now on, new translation pipelines can be added independently for other types of content beyond short articles. I'm currently developing one that will allow for practically professional translation of subtitles, regardless of their length. Thinking through and prototyping the design of said pipeline is proving to be quite fun.
+
+The new structure is very simple:
+
+In aphra/workflows you'll find the available workflows. Currently, only the original one for short articles.
+In aphra/prompts/* you can access the prompts corresponding to each workflow.
+
+This way, you have different options at your disposal: from simply customizing the prompts, modifying an existing workflow, or creating a new one from scratch.
+
+Feel like designing one? 🌐💬 Aphra 2.0 awaits you in [its repository](https://github.com/DavidLMS/aphra).
+
+Source: https://www.linkedin.com/pulse/aphra-devlog-8-lista-para-crecer-david-romero-santos-htvff
